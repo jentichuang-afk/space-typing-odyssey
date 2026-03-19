@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space Typing Odyssey</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="game-container">
+        <!-- Background Elements -->
+        <div class="stars-container"></div>
+        <div class="nebula nebula-1"></div>
+        <div class="nebula nebula-2"></div>
+
+        <!-- Landing Screen -->
+        <div id="landing-screen" class="screen glass">
+            <h1 class="glow-text">Space Typing <br><span>Odyssey</span></h1>
+            <p>Master the keys, explorer!</p>
+            <div class="mode-selection">
+                <button id="start-en" class="btn primary">English</button>
+                <button id="start-cn" class="btn secondary">中文 (Chinese)</button>
+            </div>
+        </div>
+
+        <!-- Game Area -->
+        <div id="game-area" class="screen hidden">
+            <div id="stats-bar" class="glass">
+                <div class="stat">Level: <span id="level-val">1</span></div>
+                <div class="stat">Score: <span id="score-val">0</span></div>
+                <div class="stat">Accuracy: <span id="accuracy-val">100%</span></div>
+            </div>
+
+            <div id="meteor-field">
+                <!-- Meteors (words) will be spawned here -->
+            </div>
+
+            <div id="input-container" class="glass">
+                <input type="text" id="word-input" autocomplete="off" placeholder="Type here..." autofocus>
+            </div>
+
+            <div id="progress-container">
+                <div id="progress-bar"></div>
+            </div>
+        </div>
+
+        <!-- Result Screen -->
+        <div id="result-screen" class="screen glass hidden">
+            <h2 class="glow-text">Mission Complete!</h2>
+            <div class="final-stats">
+                <p>Final Score: <span id="final-score">0</span></p>
+                <p>Accuracy: <span id="final-accuracy">0%</span></p>
+            </div>
+            <button id="restart-btn" class="btn primary">Restart Mission</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
